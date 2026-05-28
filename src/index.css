@@ -1,0 +1,301 @@
+/* Core Document Defaults */
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+/* App Layout Wrapper */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: flex-col;
+}
+
+/* Header Branding Section */
+.app-header {
+  background-color: #1e293b;
+  border-b: 1px solid #334155;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.brand-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.status-dot {
+  background-color: #10b981;
+  height: 0.75rem;
+  width: 0.75rem;
+  border-radius: 9999px;
+}
+
+.brand-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #34d399;
+}
+
+.version-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  background-color: #475569;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  color: #cbd5e1;
+}
+
+/* Main Workspace Core Frames */
+.main-workspace {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+/* Component Boxes / Card Views */
+.card {
+  width: 100%;
+  max-width: 42rem;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+}
+
+.text-center { text-align: center; }
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-3 { margin-bottom: 0.75rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+
+.description-text {
+  color: #94a3b8;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+/* Diagnostic Adaptive Status Bar Panels */
+.diagnostics-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  width: 100%;
+  max-width: 42rem;
+  box-sizing: border-box;
+}
+
+.tier-label { color: #94a3b8; margin-right: 0.5rem; }
+.tier-value {
+  font-weight: 700;
+  color: #34d399;
+  background-color: rgba(6, 78, 59, 0.5);
+  padding: 0.125rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid rgba(6, 95, 70, 0.5);
+}
+
+.progress-text { color: #94a3b8; font-size: 0.875rem; }
+.progress-number { color: #ffffff; font-family: monospace; font-weight: 600; }
+
+/* Mechanical Core Progress Bars */
+.progress-track {
+  width: 100%;
+  max-width: 42rem;
+  background-color: #1e293b;
+  height: 0.5rem;
+  border-radius: 9999px;
+  overflow: hidden;
+  border: 1px solid #334155;
+  margin-bottom: 1.5rem;
+}
+
+.progress-fill {
+  background-color: #34d399;
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+/* Buttons and Functional Selection Grids */
+.question-text {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #ffffff;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.options-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.option-button {
+  width: 100%;
+  text-align: left;
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  border: 1px solid #334155;
+  background-color: rgba(15, 23, 42, 0.5);
+  color: #cbd5e1;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.option-button:hover {
+  border-color: #475569;
+}
+
+.option-button.selected {
+  background-color: rgba(16, 185, 129, 0.1);
+  border-color: #10b981;
+  color: #6ee7b7;
+  font-weight: 500;
+}
+
+/* Master Primary Call-to-Actions */
+.primary-button {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.primary-button.active {
+  background-color: #10b981;
+  color: #0f172a;
+}
+
+.primary-button.active:hover {
+  background-color: #059669;
+}
+
+.primary-button.disabled {
+  background-color: #334155;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+/* Analytics Post-Quiz Modules */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .analytics-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.analytics-box {
+  background-color: #0f172a;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #334155;
+}
+
+.analytics-label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  display: block;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.analytics-value { font-size: 1.25rem; font-weight: 700; color: #ffffff; }
+.analytics-value.highlight { color: #10b981; }
+
+.history-log {
+  overflow-y: auto;
+  max-height: 15rem;
+  background-color: #0f172a;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.log-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e293b;
+  padding: 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #334155;
+  font-size: 0.875rem;
+}
+
+.log-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.log-indicator {
+  height: 0.625rem;
+  width: 0.625rem;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+.log-indicator.correct { background-color: #10b981; }
+.log-indicator.incorrect { background-color: #f43f5e; }
+
+.log-text { color: #cbd5e1; overflow: hidden; text-overflow: ellipsis; }
+
+.log-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-shrink: 0;
+  font-size: 0.75rem;
+}
+
+.log-tier {
+  background-color: #334155;
+  color: #cbd5e1;
+  padding: 0.125rem 0.5rem;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.log-time { color: #94a3b8; }
